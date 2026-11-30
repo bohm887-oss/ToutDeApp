@@ -17,3 +17,7 @@ EXPOSE 3001
 
 USER tda_user
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]
+
+FROM nginx:alpine
+COPY . /usr/share/nginx/html
+EXPOSE 80
